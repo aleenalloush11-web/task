@@ -1,0 +1,122 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins' , sans-serif;
+}
+body{
+  background-color: #f7f7f7;
+}
+.container{
+  display: flex;
+  height: 100vh;
+}
+.left{
+  display: flex;
+  flex: 1;
+  font-size: 2.5rem;
+  font-weight: 700;
+  padding: 100px; 
+  background-image: linear-gradient(to right, #0d7b4c, #60be95,#a4e9cb);
+  color: white;
+}
+.right{
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+.card{
+  width: 400px;
+}
+.card h2{
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+.card p{
+  color: #777;
+  margin-bottom: 20px;
+}
+label{
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.input{
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.remember{
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+input[type="checkbox"]:checked {
+  accent-color: #0d7b4c; 
+}
+.submit{
+  width: 100%;
+  background-color: #0d7b4c;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.submit:hover{
+  background-color: #0b6b42;
+}
+.or{
+  text-align: center;
+  margin: 15px 0;
+  color: #999;
+  position: relative;
+}
+.or::before{
+  content: "";
+  position: absolute;
+  width: 44%;
+  top: 50%;
+  height: 1px;
+  right: 1%;
+  background-color: #ccc;
+}
+.or::after{
+  content: "";
+  position: absolute;
+  width: 45%;
+  top: 50%;
+  left: 1%;
+  height: 1px;
+  background-color: #ccc;
+}
+.google-btn{
+  width: 100%;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.google-btn:hover{
+  background-color: #f5f5f5;
+}
+.signup{
+  text-align: center;
+  margin-top: 20px;
+  color: #555;
+}
+.signup a{
+  color: #0d7b4c;
+  text-decoration: none;
+  font-weight: 600;
+}
+.link{
+  text-decoration: none;
+  margin-left: 170px;
+  color: #0b6b42;
+}
